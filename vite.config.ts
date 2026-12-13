@@ -21,6 +21,8 @@ export default defineConfig({
         react({ compiler: true }),
         tailwindcss(),
         wayfinder({
+            command:
+                'docker compose exec -T app php artisan wayfinder:generate',
             formVariants: true,
         }),
     ]),
